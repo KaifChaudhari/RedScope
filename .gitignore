@@ -1,0 +1,31 @@
+# Antigravity & Private OJT Tracking Ledgers (Excluded from Public Repo)
+GEMINI.md
+OJT_Records/
+
+# Python Environments & Bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment Variables & Local Databases
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend Node Dependencies & Build Artifacts
+node_modules/
+dist/
+build/
+
+# OS / Editor Junk
+.DS_Store
+Thumbs.db
+*.log

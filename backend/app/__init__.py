@@ -1,0 +1,1 @@
+"""RedScope backend application package."""
